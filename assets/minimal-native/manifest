@@ -1,0 +1,13 @@
+appname=__APPNAME__
+version=1.0.0
+display_name=__DISPLAY_NAME__
+desc=__DESC__
+source=thirdparty
+platform=all
+maintainer=__MAINTAINER__
+maintainer_url=https://example.com
+os_min_version=1.1.3100
+desktop_uidir=ui
+desktop_applaunchname=__APPNAME__.main
+install_dep_apps=python312
+ctl_stop=true
