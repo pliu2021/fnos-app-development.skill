@@ -1,5 +1,11 @@
 # fnos-app-development
 
+**An Agent Skill for building apps for Feiniu NAS (fnOS).** Scaffold native apps, configure manifests and permissions, implement lifecycle scripts, build `.fpk` packages, test locally, and follow the official signing and App Center submission workflow.
+
+[Skill instructions](SKILL.md) · [Official fnOS developer docs](https://developer.fnnas.com/) · [Scaffold script](scripts/scaffold.py)
+
+To use it with an agent that supports `SKILL.md`, copy the complete skill folder (including `references/`, `scripts/`, and `assets/`) into the agent's configured skills directory. Ask the agent to read the skill and scaffold an fnOS app. The specific installation location depends on the agent.
+
 飞牛 fnOS 应用开发 Skill。基于飞牛应用开放平台官方文档（developer.fnnas.com），提供从项目骨架、配置规范、生命周期脚本，到打包、本地测试、签名与上架的完整工作流。
 
 ## 元数据
